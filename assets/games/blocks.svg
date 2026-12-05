@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e0b3a"/><stop offset="1" stop-color="#0b0618"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="160" height="100" fill="url(#bg)"/>
+  <g filter="url(#glow)">
+    <g fill="#c18dff"><rect x="70" y="10" width="11" height="11" rx="2"/><rect x="58" y="22" width="11" height="11" rx="2"/><rect x="70" y="22" width="11" height="11" rx="2"/><rect x="82" y="22" width="11" height="11" rx="2"/></g>
+    <g fill="#68e1ff"><rect x="34" y="82" width="11" height="11" rx="2"/><rect x="46" y="82" width="11" height="11" rx="2"/><rect x="58" y="82" width="11" height="11" rx="2"/><rect x="70" y="82" width="11" height="11" rx="2"/></g>
+    <g fill="#ffd86b"><rect x="82" y="70" width="11" height="11" rx="2"/><rect x="94" y="70" width="11" height="11" rx="2"/><rect x="82" y="82" width="11" height="11" rx="2"/><rect x="94" y="82" width="11" height="11" rx="2"/></g>
+    <g fill="#ff4d8d"><rect x="106" y="70" width="11" height="11" rx="2"/><rect x="106" y="82" width="11" height="11" rx="2"/><rect x="118" y="82" width="11" height="11" rx="2"/><rect x="34" y="70" width="11" height="11" rx="2"/></g>
+    <g fill="#71f2a4"><rect x="46" y="70" width="11" height="11" rx="2"/><rect x="46" y="58" width="11" height="11" rx="2"/><rect x="34" y="58" width="11" height="11" rx="2"/><rect x="118" y="70" width="11" height="11" rx="2"/></g>
+  </g>
+  <g fill="none" stroke="#c18dff" stroke-width="1.2" opacity="0.5"><rect x="58" y="46" width="11" height="11" rx="2"/><rect x="70" y="46" width="11" height="11" rx="2"/><rect x="82" y="46" width="11" height="11" rx="2"/><rect x="70" y="34" width="11" height="11" rx="2"/></g>
+</svg>

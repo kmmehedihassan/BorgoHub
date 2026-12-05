@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 100">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#062a1b"/><stop offset="1" stop-color="#03130c"/></linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="2.5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><path d="M12 0H0V12" fill="none" stroke="#1d5a3c" stroke-width="0.6" opacity="0.6"/></pattern>
+  </defs>
+  <rect width="160" height="100" fill="url(#bg)"/>
+  <rect width="160" height="100" fill="url(#grid)"/>
+  <g filter="url(#glow)">
+    <path d="M22 74 H70 V50 H106 V30 H128" fill="none" stroke="#35d48f" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="128" cy="30" r="7" fill="#9dffc6"/>
+    <circle cx="131" cy="27" r="1.6" fill="#062215"/><circle cx="131" cy="33" r="1.6" fill="#062215"/>
+    <circle cx="140" cy="70" r="6" fill="#ff4d8d"/>
+  </g>
+</svg>
